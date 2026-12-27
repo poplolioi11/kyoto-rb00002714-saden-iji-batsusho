@@ -1,0 +1,37 @@
+{
+  "title": "左傳醫事拔鈔",
+  "series": "10.5281/zenodo.24774154",
+  "version": "0.3.1",
+  "source_doi": "10.5281/zenodo.24785296",
+  "source_zip_sha256": "12ea0b956c8dc5e4c2a3c6837b6920e9d9f1e8971e2228f496c52eb2bc380204",
+  "source_document_sha256": "9b0581066e206dfbf497f4a20d3b37286f661a5818d813536a6b5793f4e62e5b",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "entries": [
+    {
+      "id": "C001",
+      "source_image_sha256": "2248a71f374cd873703f39fecc92731277b8098ae75dc29cb40145bcd88605b1",
+      "page": 6,
+      "unit": "p006-c013",
+      "position": {
+        "old": [
+          0,
+          1
+        ],
+        "new": [
+          0,
+          1
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "書",
+      "after": "晝",
+      "alternative": null,
+      "evidence": "首字聿下日框底部另有橫畫外伸，與同處雙行小字分開核對。",
+      "review": "AI 定點回看，未經真人校訂"
+    }
+  ]
+}

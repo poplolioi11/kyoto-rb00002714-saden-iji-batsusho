@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the specific version and its source witness."
+type: dataset
+title: "左傳醫事拔鈔(京都大學 RB00002714,漢文寫本)轉錄 / Saden iji batsushō [Medical Passages from the Zuo Tradition]: Transcription"
+version: "0.3.1"
+authors:
+  - family-names: "Chu"
+    given-names: "Chen-Yu"
+    orcid: "https://orcid.org/0009-0003-9738-6914"
+url: "https://doi.org/10.5281/zenodo.24774154"
